@@ -159,7 +159,7 @@ footer{background:var(--navy);padding-block:18px 20px;text-align:center}
 
 /* ===== Formal gala restyle of the envelope stage ===== */
 .stage{background:radial-gradient(90% 70% at 50% 42%,#10285a 0%,#0a1a3e 45%,#050c20 100%)}
-.stage::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stage::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .stage::after{content:"";position:absolute;inset:clamp(12px,2.4vw,26px);border:1px solid rgba(110,152,214,.28);pointer-events:none;z-index:0;box-shadow:inset 0 0 0 5px rgba(5,12,32,.0),inset 0 0 0 6px rgba(110,152,214,.12)}
 .orb{opacity:.5;width:max(900px,120vw)}
 .orb ellipse{stroke:rgba(110,152,214,.07)}
@@ -575,13 +575,13 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
   p2:"النادي فضاء علمي يجمع عشاق الفيزياء والكيمياء، نسعى فيه إلى تحويل المفاهيم النظرية إلى تجارب واقعية، وإلى تنمية الإبداع وروح الاكتشاف والعمل الجماعي. ويسعدنا أن تكون انطلاقته بحضوركم.",
   details:"تفاصيل الدعوة",kOcc:"المناسبة",kDate:"الموعد",kTime:"التوقيت",kPlace:"المكان",kHost:"الجهة الداعية",
   vOcc:"حفل افتتاح نادي "+V,vDate:"الثلاثاء 15 ديسمبر 2026",vTime:"من <span class=\"lat\">9:30</span> صباحًا إلى <span class=\"lat\">12:00</span> زوالًا",
-  vPlace:"الحديقة عند مدخل كلية العلوم والتكنولوجيا (<span class=\"lat\">ST</span>)",vHost:"نادي "+V+" · قسم علوم المادة، جامعة محمد البشير الإبراهيمي، برج بوعريريج",
+  vPlace:"الرواق عند مدخل كلية العلوم والتكنولوجيا (<span class=\"lat\">ST</span>)",vHost:"نادي "+V+" · قسم علوم المادة، جامعة محمد البشير الإبراهيمي، برج بوعريريج",
   cdT:"العدّ التنازلي لانطلاق الحفل",cdD:"يوم",cdH:"ساعة",cdM:"دقيقة",cdS:"ثانية",cdLive:"الحفل جارٍ الآن… ننتظركم!",cdAfter:"شكرًا لكم، نلتقي في نشاطات النادي القادمة",
   thanks:"نأمل أن نحظى بحضوركم، وتفضلوا بقبول فائق الاحترام والتقدير.",sign:"أعضاء نادي "+V,signS:"الكيمياء والفيزياء",
   rsvp:"تأكيد الحضور",ics:"أضف إلى التقويم",insta:"تعرّفوا على النادي",contact:"للتواصل:",copy:"نسخ",copied:"تم نسخ العنوان",selected:"حدّدنا العنوان، انسخوه من القائمة.",instaL:"إنستغرام:",socT:"للتواصل معنا",igB:"إنستغرام",emB:"البريد الإلكتروني",
   quote:"لا تكن مجرد متفرج على العلم، كن جزءًا من صناعته.",aff:"قسم علوم المادة · جامعة محمد البشير الإبراهيمي، برج بوعريريج",
   mailS:"تأكيد حضور حفل افتتاح نادي Valence",mailB:function(w){return"السلام عليكم ورحمة الله،\n\nأؤكد لكم حضوري حفل افتتاح نادي Valence إن شاء الله.\n\n"+w},
-  calS:"حفل افتتاح نادي Valence",calL:"الحديقة عند مدخل كلية العلوم والتكنولوجيا (ST) - جامعة محمد البشير الإبراهيمي - برج بوعريريج",calD:function(w){return"دعوة "+w}},
+  calS:"حفل افتتاح نادي Valence",calL:"الرواق عند مدخل كلية العلوم والتكنولوجيا (ST) - جامعة محمد البشير الإبراهيمي - برج بوعريريج",calD:function(w){return"دعوة "+w}},
  fr:{dir:"ltr",who:function(){return(F?"Professeure ":"Professeur ")+nm("fr")},
   title:function(w){return"Invitation · "+w+" · Inauguration du club Valence"},
   stTo:function(w){return(F?"À la ":"Au ")+w},salute:"À l’attention "+(F?"de Madame la":"de Monsieur le"),hi:F?"Madame la Professeure,":"Monsieur le Professeur,",
@@ -591,13 +591,13 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
   p2:"Le club est un espace scientifique qui réunit les passionnés de physique et de chimie. Nous y transformons les concepts théoriques en expériences concrètes, en cultivant la créativité, l’esprit de découverte et le travail d’équipe. Ce serait un honneur que son lancement se fasse en votre présence.",
   details:"Détails de l’invitation",kOcc:"Événement",kDate:"Date",kTime:"Horaire",kPlace:"Lieu",kHost:"Organisateur",
   vOcc:"Inauguration du club "+V,vDate:"Mardi 15 décembre 2026",vTime:"De <span class=\"lat\">9h30</span> à <span class=\"lat\">12h00</span>",
-  vPlace:"Le jardin à l’entrée de la Faculté des sciences et de la technologie (<span class=\"lat\">ST</span>)",vHost:"Club "+V+" · Département des sciences de la matière, Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arréridj",
+  vPlace:"Le portique à l’entrée de la Faculté des sciences et de la technologie (<span class=\"lat\">ST</span>)",vHost:"Club "+V+" · Département des sciences de la matière, Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arréridj",
   cdT:"Compte à rebours avant la cérémonie",cdD:"jours",cdH:"heures",cdM:"minutes",cdS:"secondes",cdLive:"La cérémonie a commencé… nous vous attendons !",cdAfter:"Merci ! Rendez-vous aux prochaines activités du club.",
   thanks:"Dans l’espoir de vous compter parmi nous, nous vous prions d’agréer l’expression de notre profond respect et de notre haute considération.",sign:"Les membres du club "+V,signS:"Chimie & Physique",
   rsvp:"Confirmer ma présence",ics:"Ajouter au calendrier",insta:"Découvrir le club",contact:"Contact :",copy:"Copier",copied:"Adresse copiée",selected:"Adresse sélectionnée : copiez-la depuis le menu.",instaL:"Instagram :",socT:"Nous contacter",igB:"Instagram",emB:"E-mail",
   quote:"Ne soyez pas un simple spectateur de la science : participez à la construire.",aff:"Département des sciences de la matière · Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arréridj",
   mailS:"Confirmation de présence – Inauguration du club Valence",mailB:function(w){return"Bonjour,\n\nJe vous confirme ma présence à la cérémonie d’inauguration du club Valence.\n\n"+w},
-  calS:"Inauguration du club Valence",calL:"Jardin à l’entrée de la Faculté ST - Université Mohamed El Bachir El Ibrahimi - Bordj Bou Arréridj",calD:function(w){return"Invitation : "+w}},
+  calS:"Inauguration du club Valence",calL:"Portique à l’entrée de la Faculté ST - Université Mohamed El Bachir El Ibrahimi - Bordj Bou Arréridj",calD:function(w){return"Invitation : "+w}},
  en:{dir:"ltr",who:function(){return"Professor "+nm("en")},
   title:function(w){return"Invitation · "+w+" · Valence Club Opening"},
   stTo:function(w){return"To "+w},salute:"To the distinguished",hi:"Dear Professor,",
@@ -607,13 +607,13 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
   p2:"The club is a scientific space that brings together those who love physics and chemistry. We aim to turn theoretical concepts into real experiments, and to nurture creativity, the spirit of discovery and teamwork. It would be our pleasure to begin this journey in your presence.",
   details:"Invitation Details",kOcc:"Occasion",kDate:"Date",kTime:"Time",kPlace:"Venue",kHost:"Hosted by",
   vOcc:"Opening ceremony of the "+V+" Club",vDate:"Tuesday, 15 December 2026",vTime:"<span class=\"lat\">9:30</span> AM – <span class=\"lat\">12:00</span> PM",
-  vPlace:"The garden at the entrance of the Faculty of Science and Technology (<span class=\"lat\">ST</span>)",vHost:V+" Club · Department of Matter Sciences, Mohamed El Bachir El Ibrahimi University, Bordj Bou Arréridj",
+  vPlace:"The portico at the entrance of the Faculty of Science and Technology (<span class=\"lat\">ST</span>)",vHost:V+" Club · Department of Matter Sciences, Mohamed El Bachir El Ibrahimi University, Bordj Bou Arréridj",
   cdT:"Countdown to the ceremony",cdD:"days",cdH:"hours",cdM:"minutes",cdS:"seconds",cdLive:"The ceremony is under way… we look forward to seeing you!",cdAfter:"Thank you! See you at the club’s upcoming activities.",
   thanks:"We sincerely hope you will be able to join us. Please accept the assurance of our highest respect and esteem.",sign:"The members of the "+V+" Club",signS:"Chemistry & Physics",
   rsvp:"Confirm attendance",ics:"Add to calendar",insta:"Discover the club",contact:"Contact:",copy:"Copy",copied:"Address copied",selected:"Address selected: copy it from the menu.",instaL:"Instagram:",socT:"Get in touch",igB:"Instagram",emB:"Email",
   quote:"Don’t just watch science happen — be part of making it.",aff:"Department of Matter Sciences · Mohamed El Bachir El Ibrahimi University, Bordj Bou Arréridj",
   mailS:"Attendance confirmation – Valence Club Opening",mailB:function(w){return"Hello,\n\nI am pleased to confirm my attendance at the Valence Club opening ceremony.\n\n"+w},
-  calS:"Valence Club Opening Ceremony",calL:"Garden at the entrance of the ST Faculty - Mohamed El Bachir El Ibrahimi University - Bordj Bou Arréridj",calD:function(w){return"Invitation: "+w}}
+  calS:"Valence Club Opening Ceremony",calL:"Portico at the entrance of the ST Faculty - Mohamed El Bachir El Ibrahimi University - Bordj Bou Arréridj",calD:function(w){return"Invitation: "+w}}
  };
  var LANG="ar",T=I.ar,WHO="";
  function setLang(l){
@@ -675,7 +675,7 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
    var p=P[i];p.life-=dt;if(p.life<=0){P.splice(i,1);continue}
    p.vy+=p.g*dt;p.vx*=1-1.3*dt;p.vy*=1-.6*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.rot+=p.vr*dt;p.tw+=dt*9;
    var al=Math.min(1,p.life/p.max*2)*(.6+.4*Math.sin(p.tw));
-   ctx.globalAlpha=Math.max(0,al);ctx.fillStyle=p.col;ctx.shadowColor=p.col;ctx.shadowBlur=10;
+   ctx.globalAlpha=Math.max(0,al);ctx.fillStyle=p.col;ctx.shadowBlur=0;
    if(p.dot){ctx.beginPath();ctx.arc(p.x,p.y,p.r*.35,0,6.28);ctx.fill()}else star(p.x,p.y,p.r*(.7+.3*Math.sin(p.tw)),p.rot);
   }
   ctx.globalAlpha=1;ctx.shadowBlur=0;
@@ -702,22 +702,23 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
  (function(){
   var c=document.getElementById("field");if(!c)return;
   var g=c.getContext("2d"),qp=document.getElementById("qp"),qn=document.getElementById("qn");
-  var dpr=Math.min(devicePixelRatio||1,1.5),w,h,A={x:0,y:0},B={x:0,y:0},N,parts=[],t=0;
+  var dpr=1,w,h,A={x:0,y:0},B={x:0,y:0},N,parts=[],t=0;
   var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function fit(){w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;g.setTransform(dpr,0,0,dpr,0,0);N=w<700?420:760;place()}
+  function fit(){w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;g.setTransform(dpr,0,0,dpr,0,0);N=w<700?220:420;place()}
   function place(){var m=w<700,o=Math.sin(t*.00045)*h*.02;
    if(m){A.x=w*.16;A.y=h*.13+o;B.x=w*.84;B.y=h*.89-o}else{A.x=w*.17;A.y=h*.54+o;B.x=w*.83;B.y=h*.54-o}
    qp.style.transform="translate("+A.x+"px,"+A.y+"px)";qn.style.transform="translate("+B.x+"px,"+B.y+"px)"}
   function spawn(p){var a=Math.random()*6.2832,r=14+Math.random()*6;p.d=Math.random()<.5?1:-1;var Q=p.d>0?A:B;p.x=Q.x+Math.cos(a)*r;p.y=Q.y+Math.sin(a)*r;p.life=0;p.max=500+Math.random()*900;p.v=.7+Math.random()*.9;return p}
   function field(x,y){var ax=x-A.x,ay=y-A.y,bx=x-B.x,by=y-B.y,ra=Math.pow(ax*ax+ay*ay,1.5)+1,rb=Math.pow(bx*bx+by*by,1.5)+1;
    var ex=ax/ra-bx/rb,ey=ay/ra-by/rb,m=Math.hypot(ex,ey)||1;return[ex/m,ey/m]}
+  var vis=true;if(window.IntersectionObserver)new IntersectionObserver(function(l){vis=l[0].isIntersecting}).observe(c);
   fit();addEventListener("resize",fit);
   for(var i=0;i<N;i++){var p=spawn({});var k=Math.random()*400|0;for(var s=0;s<k;s++){var e=field(p.x,p.y);p.x+=e[0]*p.v*2*p.d;p.y+=e[1]*p.v*2*p.d}parts.push(p)}
   var GOLD=[226,192,122],SKY=[126,182,255],BK=10,cols=[];
   for(var b=0;b<BK;b++){var u=b/(BK-1);cols.push("rgba("+Math.round(GOLD[0]+(SKY[0]-GOLD[0])*u)+","+Math.round(GOLD[1]+(SKY[1]-GOLD[1])*u)+","+Math.round(GOLD[2]+(SKY[2]-GOLD[2])*u)+",")}
   function frame(){
    if(!document.body.contains(c))return;
-   if(!document.hidden){
+   if(!document.hidden&&vis){
     t+=16;place();
     g.globalCompositeOperation="destination-out";g.fillStyle="rgba(0,0,0,.045)";g.fillRect(0,0,w,h);
     g.globalCompositeOperation="lighter";g.lineWidth=w<700?.8:1;g.lineCap="round";
@@ -756,7 +757,7 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
 (function(){
  var c=document.getElementById("atom");if(!c)return;
  var g=c.getContext("2d"),tag=document.getElementById("atomName"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
- var N=innerWidth<600?6000:10000,W=0,H=0;
+ var N=innerWidth<600?2200:4200,W=0,H=0;
  /* [name, n, radial*angular amplitude, extent in Bohr radii] */
  var O=[
   ["3dz²",function(r,x,y,z){return r*r*Math.exp(-r/3)*(3*z*z-1)},22],
@@ -766,7 +767,7 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
  function sample(o){
   var f=o[1],R=o[2],max=0,P=new Float32Array(N*3),S=new Int8Array(N),i,v,p;
   function point(){var r=Math.random()*R,z=2*Math.random()-1,a=Math.random()*6.2832,s=Math.sqrt(1-z*z),x=s*Math.cos(a),y=s*Math.sin(a),k=f(r,x,y,z);return[r*x,r*y,r*z,k,r*r*k*k]}
-  for(i=0;i<40000;i++)max=Math.max(max,point()[4]);
+  for(i=0;i<6000;i++)max=Math.max(max,point()[4]);
   for(i=0;i<N;){p=point();if(Math.random()*max<p[4]){P[i*3]=p[0]/R;P[i*3+1]=p[1]/R;P[i*3+2]=p[2]/R;S[i]=p[3]>0?1:-1;i++}}
   return{P:P,S:S,name:o[0]};
  }
@@ -775,7 +776,7 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
   x.fillStyle=q;x.fillRect(0,0,16,16);return d}
  var plus=dot("22,102,223"),minus=dot("93,151,239"),k=0,cur=sample(O[0]),born=0,yaw=.6;
  tag.textContent=cur.name;
- function size(){var d=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
+ function size(){var d=1;W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
  function draw(t){
   if(!W||c.clientWidth!==W||c.clientHeight!==H)size();
   var age=t-born,fade=still?1:Math.max(0,Math.min(1,age/900,(7000-age)/900));
@@ -787,7 +788,7 @@ html body .soc-tx small{white-space:normal!important;overflow:visible!important;
    g.drawImage(S[i]>0?plus:minus,W/2+x1*sc-s/2,H/2-(z*cp-y1*sp)*sc-s/2,s,s);
   }
   g.globalAlpha=1;g.globalCompositeOperation="source-over";
-  g.fillStyle="#fff";g.shadowColor="#fff";g.shadowBlur=14;g.beginPath();g.arc(W/2,H/2,3,0,6.2832);g.fill();g.shadowBlur=0;
+  g.fillStyle="#fff";g.beginPath();g.arc(W/2,H/2,3,0,6.2832);g.fill();
  }
  function loop(t){
   var st=document.getElementById("stage");
